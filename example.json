@@ -1,0 +1,18 @@
+{
+  "name": "Top-floor flat, 90 m2",
+  "floor_area": 90, "height": 3.0, "mass": "heavy", "air_changes": 1.5,
+  "roof": {"area": 90, "u": 3.0, "absorptance": 0.7},
+  "walls": [
+    {"facing": 180, "area": 24, "u": 2.0, "absorptance": 0.6}, {"facing": 0, "area": 24, "u": 2.0, "absorptance": 0.6},
+    {"facing": 90, "area": 22, "u": 2.0, "absorptance": 0.6}, {"facing": 270, "area": 22, "u": 2.0, "absorptance": 0.6}
+  ],
+  "windows": [
+    {"facing": 180, "area": 6, "u": 5.7, "g": 0.8}, {"facing": 0, "area": 4, "u": 5.7, "g": 0.8}, {"facing": 270, "area": 4, "u": 5.7, "g": 0.8}
+  ],
+  "options": [
+    {"name": "White roof", "change": {"roof": {"absorptance": 0.25}}},
+    {"name": "Insulated roof, 50 mm", "change": {"roof": {"u": 0.55}}},
+    {"name": "Window shades", "change": {"windows": {"shade": 0.4}}},
+    {"name": "Windows open at night", "change": {"night_air": {"from": 19, "to": 7, "changes": 8}}}
+  ]
+}

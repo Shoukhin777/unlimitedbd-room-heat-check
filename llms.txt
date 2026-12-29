@@ -1,0 +1,14 @@
+# Room Heat Check
+
+> Find out how hot a home gets over a year, and whether a white roof, shades, insulation or night air would help most.
+
+- README.md: purpose, file format, accuracy and limits
+- example.json
+- heat.py
+- sun.py
+- test_tool.py
+- tool.py
+- weather.py
+
+Limits: A first check, not an energy certificate. The whole home has one air temperature, the floor loses no heat, and humidity is left out, although humid air feels hotter. Cooling is the heat to remove, not the electricity used.
+It reads the files you name and writes only the outputs you ask for. It uses no network.

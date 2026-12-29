@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0",
+  "name": "unlimitedbd-room-heat-check",
+  "title": "Room Heat Check",
+  "summary": "Find out how hot a home gets over a year, and whether a white roof, shades, insulation or night air would help most.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py example.json weather.epw",
+    "inputs": "JSON description of a home and an EPW weather file",
+    "outputs": "Too-hot hours, peak temperature and cooling need for each option",
+    "limitations": "A first check, not an energy certificate. The whole home has one air temperature, the floor loses no heat, and humidity is left out, although humid air feels hotter. Cooling is the heat to remove, not the electricity used."
+  },
+  "source_files": [
+    "example.json",
+    "heat.py",
+    "sun.py",
+    "tool.py",
+    "weather.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "architecture",
+    "passive-cooling",
+    "thermal-comfort",
+    "building-physics",
+    "epw",
+    "climate",
+    "energy",
+    "python",
+    "open-source",
+    "unlimitedbd-labs"
+  ],
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  }
+}
